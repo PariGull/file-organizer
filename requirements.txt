@@ -1,0 +1,5 @@
+# Python File Organizer
+# No external dependencies required
+
+# Built-in libraries used:
+# os, shutil
